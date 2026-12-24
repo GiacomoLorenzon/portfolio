@@ -26,7 +26,26 @@ const researchThemes = [
 ];
 
 const publications = [
-  { year: "2026", title: "Optimal Transport Dropout for Structured Predictive Uncertainty", authors: "Giacomo Lorenzon, Francesco Regazzoni", venue: "arXiv preprint, arXiv:2609.33377", links: [{ label: "arXiv", href: "https://arxiv.org/abs/2609.33377" }] },
+  {
+    year: "2026",
+    title: "Optimal Transport Dropout for Structured Predictive Uncertainty",
+    authors: "Giacomo Lorenzon, Francesco Regazzoni",
+    venue: "arXiv preprint, arXiv:2609.33377",
+    links: [
+      {
+        label: "arXiv",
+        href: "https://arxiv.org/abs/2609.33377"
+      },
+      {
+        label: "PDF",
+        href: "https://arxiv.org/pdf/2609.33377"
+      },
+      {
+        label: "Code",
+        href: "https://github.com/GiacomoLorenzon/optimal-transport-dropout"
+      }
+    ]
+  },
   { year: "2024", title: "A discontinuous Galerkin method for the three-dimensional heterodimer model with application to prion-like proteins’ dynamics", authors: "Paola F. Antonietti, Mattia Corti, Giacomo Lorenzon", venue: "Proceedings of the European Congress of Mathematics, 2024", links: [{ label: "arXiv", href: "https://arxiv.org/abs/2407.16065" }] },
 ];
 

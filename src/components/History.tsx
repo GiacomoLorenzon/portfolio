@@ -1,5 +1,6 @@
 import React from "react";
 import PublicIcon from "@mui/icons-material/Public";
+import ens from "../assets/images/ens.png";
 import poli from "../assets/images/logo_polimi.webp";
 import sorbonne from "../assets/images/logo_sorbonne.svg";
 import lvt from "../assets/images/logo_lvt.png";
@@ -9,6 +10,18 @@ import sailing from "../assets/images/pst.png";
 import "../assets/styles/History.scss";
 
 const education = [
+  {
+    period: "January 2027 onwards",
+    location: "Paris, France",
+    institution: "École normale supérieure — Université PSL",
+    degree: "Visiting PhD Researcher",
+    details: [
+      "Department: Département de mathématiques et applications (DMA)",
+      "Host: Prof. Gabriel Peyré",
+      "Research focus: optimal transport, Wasserstein gradient flows and their applications to machine learning"
+    ],
+    logo: ens
+  },
   { period: "2025 - 2028", location: "Milan, Italy", institution: "Politecnico di Milano", degree: "PhD in Mathematical Models and Methods in Engineering", details: ["GPA: 30/30", "Supervisor: Prof. Francesco Regazzoni", "Research focus: geometric and probabilistic methods for uncertainty quantification in machine learning"], logo: poli },
   { period: "2021 - 2024", location: "Milan, Italy", institution: "Politecnico di Milano", degree: "MSc in Mathematical Engineering — Computational Science and Computational Learning", details: ["GPA: 29.2/30 · Final grade: 110/110 cum laude", "Master’s thesis on discontinuous Galerkin methods for the heterodimer model of prion dynamics, under the supervision of Prof. Paola Antonietti", "Relevant coursework: Algorithms and Parallel Computing, Advanced Programming for Scientific Computing, Advanced Partial Differential Equations, Real and Functional Analysis, Numerical Analysis for Partial Differential Equations, Computational Fluid Dynamics, Graph Optimisation and Stochastic Dynamical Models", "Activities: AIM member, mentorship programme and PoliMi Sailing Team", "Recognitions: two merit-based scholarships"], logo: poli },
   { period: "2022 - 2023", location: "Paris, France", institution: "Sorbonne Université / Pierre et Marie Curie", degree: "Exchange in Mathematics and Computational Mechanics", details: ["Relevant coursework: Numerical Methods for Fluid Mechanics, Turbulence Dynamics and Vortex Dynamics", "Activities: French course and Collège Orchestra", "Recognitions: merit-based admission to the Cité Internationale Universitaire de Paris - Collège Néerlandais"], logo: sorbonne },
@@ -24,11 +37,44 @@ const activities = [
 
 export function About() {
   return (
-    <section className="content-section about" id="about" aria-labelledby="about-title">
+    <section
+      className="content-section about"
+      id="about"
+      aria-labelledby="about-title"
+    >
       <p className="section-kicker">Profile</p>
       <h2 id="about-title">About</h2>
-      <p className="about-copy">I am a PhD researcher at Politecnico di Milano, working under the supervision of Professor Francesco Regazzoni at the interface of applied mathematics, probabilistic machine learning and scientific computing. My current research studies how predictive distributions can be learned and regularised through optimal transport, proper scoring rules and stochastic or geometric constructions, with particular attention to calibration, model misspecification and high-dimensional scientific applications.</p>
-      <p className="languages"><PublicIcon aria-hidden="true" /><strong>Languages</strong> Italian (native), English and French.</p>
+
+      <p className="about-copy">
+        I am a PhD researcher in Mathematical Models and Methods in
+        Engineering at Politecnico di Milano, under the supervision
+        of Professor Francesco Regazzoni. My research lies at the
+        intersection of applied mathematics, probability, optimal
+        transport and machine learning.
+      </p>
+
+      <p className="about-copy">
+        In January 2027, I will join the Département de mathématiques
+        et applications at the École normale supérieure (ENS) in
+        Paris as a visiting PhD researcher, working with Professor
+        Gabriel Peyré on optimal transport and gradient flows in
+        machine learning.
+      </p>
+
+      <p className="about-copy">
+        I am particularly interested in the mathematical foundations
+        of probabilistic machine learning, high-dimensional
+        optimisation and uncertainty quantification. My current work
+        investigates how the geometry of probability measures can
+        inform the design of learning algorithms and the construction
+        of reliable predictive distributions, with applications to
+        scientific computing and complex physical systems.
+      </p>
+
+      <p className="languages">
+        <PublicIcon aria-hidden="true" />
+        <strong>Languages</strong> Italian (native), English and French.
+      </p>
     </section>
   );
 }
@@ -37,7 +83,7 @@ function History() {
   return (
     <section className="content-section academic" id="education" aria-labelledby="education-title">
       <p className="section-kicker">Background</p>
-      <h2 id="education-title">Education</h2>
+      <h2 id="education-title">Education and Research Experience</h2>
       <div className="education-list">
         {education.map((entry, index) => (
           <article className="education-entry" key={`${entry.period}-${entry.degree}`}>
